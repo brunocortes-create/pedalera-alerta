@@ -1,3 +1,4 @@
 .env
 sessions/
 dados/
+__pycache__/
