@@ -1,0 +1,116 @@
+name: Enviar boletim ao WhatsApp
+
+# Envia docs/boletim.json (campo "texto") ao grupo de WhatsApp via Whapi.Cloud.
+# Sem LLM. Gatilho: cron-job.org chama workflow_dispatch (não há cron nativo aqui
+# de propósito: um atraso de ~1h do GitHub mandaria o boletim tarde demais).
+#
+#   cron-job.org, 2 chamadas por dia, corpo JSON:
+#     21h45 BRT  {"ref":"main","inputs":{"ultima_chance":"false"}}
+#     22h30 BRT  {"ref":"main","inputs":{"ultima_chance":"true"}}
+#
+# Interruptor: variável do repositório ENVIO_WHATSAPP = off | dry | on
+#   (Settings → Secrets and variables → Actions → Variables).
+#   Vazia ou ausente = off. "dry" roda as travas e mostra o texto no log, sem enviar.
+#
+# Secrets necessários: WHAPI_TOKEN, WHATSAPP_GROUP_ID (termina em @g.us).
+#
+# Garantia "no máximo uma vez": antes de enviar, o marcador
+# config/envio-whatsapp.json (status "enviando") é publicado na main. Se esse push
+# falhar, nada é enviado. Se o envio ficar ambíguo (rede/5xx), o status vira
+# "incerto" e as próximas execuções NÃO reenviam: ficam vermelhas até alguém conferir.
+
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'enviar = rotina normal; listar_grupos = descobrir o ID do grupo'
+        type: choice
+        options: [enviar, listar_grupos]
+        default: enviar
+      modo:
+        description: 'config = segue a variável ENVIO_WHATSAPP; dry = só simula (nunca envia)'
+        type: choice
+        options: [config, dry]
+        default: config
+      ultima_chance:
+        description: 'true no último disparo do dia: se ainda não deu para enviar, fica vermelho'
+        type: choice
+        options: ['false', 'true']
+        default: 'false'
+      nome_grupo:
+        description: 'só para listar_grupos: parte do nome do grupo'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+# Mesmo grupo dos outros workflows que dão push: nunca dois pushes ao mesmo tempo
+concurrency:
+  group: pedal-rio-commits
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    if: github.event.inputs.acao != 'listar_grupos'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Travas (data, texto, marcador, interruptor)
+        id: prep
+        env:
+          ENVIO_WHATSAPP: ${{ github.event.inputs.modo == 'dry' && 'dry' || vars.ENVIO_WHATSAPP }}
+          ULTIMA_CHANCE: ${{ github.event.inputs.ultima_chance }}
+        run: python3 enviar_whatsapp.py preparar
+
+      - name: Reservar o envio (push do marcador na main)
+        id: reserva
+        if: steps.prep.outputs.enviar == 'true'
+        run: |
+          git config user.name "Pedal Rio Bot"
+          git config user.email "bot@pedalrio.local"
+          git add config/envio-whatsapp.json
+          git commit -m "Envio WhatsApp: reservado [automático]"
+          git pull --rebase origin main
+          git push origin main
+
+      - name: Enviar ao grupo
+        id: envio
+        if: steps.reserva.outcome == 'success'
+        env:
+          ENVIO_WHATSAPP: 'on'
+          WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
+          WHATSAPP_GROUP_ID: ${{ secrets.WHATSAPP_GROUP_ID }}
+        run: python3 enviar_whatsapp.py enviar
+
+      # Roda mesmo se o envio falhou, para o marcador refletir o resultado.
+      # Se este push falhar, o marcador fica "enviando" e nenhuma execução
+      # seguinte reenvia (fica vermelho para conferência manual): lado seguro.
+      - name: Registrar o resultado (push do marcador)
+        if: always() && steps.reserva.outcome == 'success'
+        run: |
+          git add config/envio-whatsapp.json
+          if git diff --staged --quiet; then echo "Marcador inalterado."; exit 0; fi
+          git commit -m "Envio WhatsApp: resultado [automático]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            echo "push falhou (tentativa $i); aguardando..."; sleep 5
+          done
+          exit 1
+
+  listar:
+    if: github.event.inputs.acao == 'listar_grupos'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Listar grupos que contêm o nome informado
+        env:
+          WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
+          NOME_GRUPO: ${{ github.event.inputs.nome_grupo }}
+        run: python3 enviar_whatsapp.py listar
