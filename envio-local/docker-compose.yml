@@ -1,0 +1,25 @@
+services:
+  waha:
+    image: devlikeapro/waha
+    container_name: waha
+    restart: always
+    ports:
+      - "127.0.0.1:3000:3000"
+    env_file: .env
+    volumes:
+      - ./sessions:/app/.sessions
+
+  # Só roda quando chamado: docker compose run --rm enviador
+  # (profiles evita que "docker compose up" dispare um envio sem querer)
+  enviador:
+    build: .
+    profiles: ["manual"]
+    environment:
+      WAHA_URL: http://waha:3000
+      WAHA_API_KEY: ${WAHA_API_KEY}
+      WHATSAPP_GROUP_ID: ${WHATSAPP_GROUP_ID:-}
+      ENVIO_WHATSAPP: ${ENVIO_WHATSAPP:-off}
+      ULTIMA_CHANCE: ${ULTIMA_CHANCE:-false}
+      NOME_GRUPO: ${NOME_GRUPO:-}
+    volumes:
+      - ./dados:/data
