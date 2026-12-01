@@ -21,5 +21,6 @@ services:
       ENVIO_WHATSAPP: ${ENVIO_WHATSAPP:-off}
       ULTIMA_CHANCE: ${ULTIMA_CHANCE:-false}
       NOME_GRUPO: ${NOME_GRUPO:-}
+      HEALTHCHECK_URL: ${HEALTHCHECK_URL:-}
     volumes:
       - ./dados:/data

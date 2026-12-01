@@ -15,6 +15,8 @@ Variáveis de ambiente:
   WAHA_SESSION       padrão default
   WHATSAPP_GROUP_ID  ID do grupo, termina em @g.us
   ULTIMA_CHANCE      "true" no último disparo do dia (só muda o código de saída)
+  HEALTHCHECK_URL    URL de ping do healthchecks.io (opcional). Sucesso = ping normal;
+                     falha = ping /fail. Se nenhum ping chegar no prazo, o monitor avisa.
   NOME_GRUPO         filtro do comando listar
   DATA_DIR           padrão /data (marcador e log)
   BOLETIM_URL        padrão: docs/boletim.json da main (aceita file:// nos testes)
@@ -168,6 +170,28 @@ def _id_mensagem(dados):
         return None
 
 
+def _ping(ok, msg=""):
+    """Avisa o monitor externo (healthchecks.io). Erro aqui nunca derruba o envio.
+
+    Nunca registra a URL no log: ela contém o identificador do monitor.
+    """
+    url = os.environ.get("HEALTHCHECK_URL", "").strip().rstrip("/")
+    if not url.startswith(("https://", "http://")):
+        return
+    alvo = url if ok else url + "/fail"
+    req = urllib.request.Request(
+        alvo,
+        method="POST",
+        data=msg[:500].encode("utf-8"),
+        headers={"Content-Type": "text/plain; charset=utf-8"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10):
+            pass
+    except Exception as e:
+        log(f"Aviso: não consegui avisar o monitor ({type(getattr(e, 'reason', e)).__name__}).")
+
+
 def cmd_enviar():
     m = modo()
     if m == "off":
@@ -178,6 +202,8 @@ def cmd_enviar():
         texto, data_alvo = verificar_boletim()
     except Bloqueio as b:
         log(f"Sem envio: {b}.")
+        if ultima:
+            _ping(False, f"Sem envio no último disparo: {b}")
         return 1 if ultima else 0
 
     marc = ler_marcador()
@@ -186,16 +212,19 @@ def cmd_enviar():
         st = marc.get("status")
         if st == "enviado":
             log(f"Boletim de {data_alvo} já enviado ({marc.get('atualizado_em')}).")
+            _ping(True, f"Boletim de {data_alvo} já enviado.")
             return 0
         if st in ("enviando", "incerto"):
             log(
                 f"ATENÇÃO: envio de {data_alvo} em estado '{st}': pode ter chegado ao grupo ou não. "
                 f"Confira no WhatsApp; se não chegou, apague {MARCADOR.name} da pasta dados."
             )
+            _ping(False, f"Envio de {data_alvo} em estado '{st}': confira o grupo.")
             return 1
         tentativas = int(marc.get("tentativas", 0))
         if tentativas >= MAX_TENTATIVAS:
             log(f"{tentativas} tentativas falharam para {data_alvo}; parei.")
+            _ping(False, f"{tentativas} tentativas falharam para {data_alvo}.")
             return 1
 
     if m == "dry":
@@ -208,6 +237,7 @@ def cmd_enviar():
     grupo = os.environ.get("WHATSAPP_GROUP_ID", "").strip()
     if not os.environ.get("WAHA_API_KEY") or not grupo.endswith("@g.us"):
         log("WAHA_API_KEY ausente ou WHATSAPP_GROUP_ID ausente/sem '@g.us'.")
+        _ping(False, "Configuração incompleta: WAHA_API_KEY ou WHATSAPP_GROUP_ID.")
         return 1
 
     # Reserva local ANTES do envio: se o processo morrer no meio, não reenvia.
@@ -221,24 +251,29 @@ def cmd_enviar():
             log(f"WAHA inacessível ({curto}); nada foi enviado. Tentará de novo no próximo disparo.")
             marc.update({"status": "falhou", "detalhe": f"waha inacessível: {curto}"})
             gravar_marcador(marc)
+            _ping(False, f"WAHA inacessível ({curto}). Nada foi enviado.")
             return 1
         log(f"Falha de rede ({curto}): pode ter sido enviado. Confira o grupo.")
         marc.update({"status": "incerto", "detalhe": f"rede: {curto}"})
         gravar_marcador(marc)
+        _ping(False, f"Falha de rede ({curto}): pode ter sido enviado. Confira o grupo.")
         return 1
     if 200 <= status < 300 and not (isinstance(dados, dict) and dados.get("sent") is False):
         marc.update({"status": "enviado", "message_id": _id_mensagem(dados), "detalhe": f"http {status}"})
         gravar_marcador(marc)
         log(f"Boletim de {data_alvo} enviado (http {status}).")
+        _ping(True, f"Boletim de {data_alvo} enviado (http {status}).")
         return 0
     if 400 <= status < 500:
         log(f"WAHA recusou (http {status}): {curto}")
         marc.update({"status": "falhou", "detalhe": f"http {status}: {curto}"[:200]})
         gravar_marcador(marc)
+        _ping(False, f"WAHA recusou (http {status}): {curto}")
         return 1
     log(f"Resposta ambígua do WAHA (http {status}): {curto}. Confira o grupo.")
     marc.update({"status": "incerto", "detalhe": f"http {status}: {curto}"[:200]})
     gravar_marcador(marc)
+    _ping(False, f"Resposta ambígua do WAHA (http {status}): {curto}. Confira o grupo.")
     return 1
 
 

@@ -45,8 +45,8 @@ real**: só com um WAHA simulado. Por isso, o primeiro teste é sempre no grupo-
 
 No PowerShell:
 ```powershell
-schtasks /Create /TN "PedalRio Envio 21h45" /SC DAILY /ST 21:45 /TR "cmd /c cd /d C:\pedal-rio-waha && docker compose run --rm enviador"
-schtasks /Create /TN "PedalRio Envio 22h30" /SC DAILY /ST 22:30 /TR "cmd /c cd /d C:\pedal-rio-waha && docker compose run --rm -e ULTIMA_CHANCE=true enviador"
+schtasks /Create /TN "PedalRio Envio 21h45" /SC DAILY /ST 21:45 /TR "cmd /c cd /d C:\pedal-rio-waha && docker compose run --rm -T enviador >> dados\envio.log 2>&1"
+schtasks /Create /TN "PedalRio Envio 22h30" /SC DAILY /ST 22:30 /TR "cmd /c cd /d C:\pedal-rio-waha && docker compose run --rm -T -e ULTIMA_CHANCE=true enviador >> dados\envio.log 2>&1"
 ```
 Confira que o relógio do Windows está no horário de Brasília. O computador precisa estar **ligado, com o seu usuário logado e o Docker Desktop aberto** nesses horários.
 
@@ -56,9 +56,22 @@ Para trocar para o grupo real: ajuste `WHATSAPP_GROUP_ID` no `.env` (mesmo coman
 
 No `.env`: `ENVIO_WHATSAPP=off` desliga tudo, `dry` só mostra o texto, `on` envia.
 
+## Monitor de falhas (healthchecks.io, gratuito)
+
+Sem isto, se a sessão do WhatsApp cair, o PC estiver desligado ou o Docker fechado, **ninguém é avisado**. O monitor funciona como "dead man's switch": o script avisa quando dá certo, e o monitor manda e-mail se o aviso não chegar no prazo.
+
+1. Crie uma conta em https://healthchecks.io (plano Hobbyist, gratuito: 20 monitores).
+2. Crie um monitor "Pedal Rio envio" com **Schedule** diário às **21:45** (fuso America/Sao_Paulo) e **Grace Time** de **1 hora**. Isso cobre o disparo das 22h30; o alerta sai se nada chegar até ~22h45.
+3. Em Integrations, confirme que o seu e-mail está ligado ao monitor.
+4. Copie a **ping URL** do monitor (`https://hc-ping.com/...`). Ela é um segredo: não cole em chat nem no GitHub.
+5. No PowerShell, na pasta `C:\pedal-rio-waha`, rode `notepad .env` e acrescente uma linha: `HEALTHCHECK_URL=` seguida da URL. Salve.
+6. Teste: `docker compose run --rm -e ENVIO_WHATSAPP=on enviador` no mesmo dia em que já enviou. Deve aparecer "já enviado" e o monitor deve registrar um ping de sucesso.
+
+O que o monitor recebe: sucesso (enviado ou já enviado), `/fail` (WAHA recusou, sessão fora de WORKING, WAHA inacessível, estado incerto, configuração incompleta, boletim bloqueado no último disparo) e, se nada chegar, o alerta por prazo. Não envia ping em `dry`, nem quando o boletim ainda não saiu às 21h45 (o disparo das 22h30 decide).
+
 ## Se algo der errado
 
-- **Não há aviso por e-mail.** Veja `dados\envio.log` ou a coluna "Último resultado" no Agendador de Tarefas (0x0 = ok, 0x1 = não enviou).
+- **Aviso de falha por e-mail:** veja a seção "Monitor de falhas" abaixo. Sem o monitor configurado, só dá para ver `dados\envio.log` ou a coluna "Último resultado" no Agendador de Tarefas (0 = ok, 1 = não enviou).
 - O marcador `dados\envio-whatsapp.json` tem o `status` do dia:
   - `enviado`: ok.
   - `falhou`: nada foi enviado (WAHA fora do ar, recusa). Tenta de novo no próximo disparo, até 3 vezes.
