@@ -3,6 +3,9 @@ services:
     image: devlikeapro/waha
     container_name: waha
     restart: always
+    # O WEBJS roda um Chromium; o /dev/shm padrão do Docker (64 MB) é pequeno e o navegador
+    # pode cair ("The browser has been disconnected"). 1 GB é a correção padrão para Chromium em Docker.
+    shm_size: "1gb"
     ports:
       - "127.0.0.1:3000:3000"
     env_file: .env
