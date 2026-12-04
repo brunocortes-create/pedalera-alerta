@@ -1,99 +1,105 @@
 {
-  "gerado_em": "2026-12-03T03:15:15.950865-03:00",
+  "gerado_em": "2026-12-04T03:15:15.019416-03:00",
   "hora_local": "03:15",
-  "data_alvo": "2026-12-03",
-  "status": "confirmado",
-  "titulo": "✅ CONFIRMADO",
-  "resumo": "Leitura das 03:15: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
+  "data_alvo": "2026-12-04",
+  "status": "indisponivel",
+  "titulo": "⚠️ Atualização das 3h não rodou",
+  "resumo": "A fonte de clima não respondeu. Vale o boletim da noite — e confira o céu e a câmera do seu trecho antes de sair.",
   "avisos": [],
   "pontos": {
     "barra_recreio": {
       "nome": "Barra/Recreio",
-      "status": "confirmado",
-      "motivos": [],
+      "status": "indisponivel",
+      "motivos": [
+        "Open-Meteo nao respondeu agora"
+      ],
       "agora": {
-        "chuva_prob_max_pct": 74,
-        "chuva_prob_largada_pct": 24,
-        "chuva_mm_total": 3.2,
-        "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 13.2,
-        "rajada_max_kmh": 34.9,
-        "vento_dir_cardeal": "SO",
-        "temp_min_c": 24,
-        "temp_max_janela_c": 25,
-        "sensacao_largada_c": 28,
-        "confianca": "media",
-        "ok": true
+        "chuva_prob_max_pct": null,
+        "chuva_prob_largada_pct": null,
+        "chuva_mm_total": null,
+        "chuva_mm_madrugada_antes": null,
+        "vento_med_kmh": null,
+        "rajada_max_kmh": null,
+        "vento_dir_cardeal": null,
+        "temp_min_c": null,
+        "temp_max_janela_c": null,
+        "sensacao_largada_c": null,
+        "confianca": null,
+        "ok": false
       },
       "vespera": {
-        "chuva_prob_max_pct": 82,
-        "chuva_mm_total": 2.6,
-        "rajada_max_kmh": 31.0,
+        "chuva_prob_max_pct": 8,
+        "chuva_mm_total": 0.0,
+        "rajada_max_kmh": 29.9,
         "confianca": "alta"
       },
       "medido_alerta_rio": null
     },
     "zona_sul": {
       "nome": "Zona Sul",
-      "status": "confirmado",
-      "motivos": [],
+      "status": "indisponivel",
+      "motivos": [
+        "Open-Meteo nao respondeu agora"
+      ],
       "agora": {
-        "chuva_prob_max_pct": 58,
-        "chuva_prob_largada_pct": 14,
-        "chuva_mm_total": 0.6,
-        "chuva_mm_madrugada_antes": 0.4,
-        "vento_med_kmh": 9.5,
-        "rajada_max_kmh": 32.8,
-        "vento_dir_cardeal": "O",
-        "temp_min_c": 24,
-        "temp_max_janela_c": 25,
-        "sensacao_largada_c": 28,
-        "confianca": "media",
-        "ok": true
+        "chuva_prob_max_pct": null,
+        "chuva_prob_largada_pct": null,
+        "chuva_mm_total": null,
+        "chuva_mm_madrugada_antes": null,
+        "vento_med_kmh": null,
+        "rajada_max_kmh": null,
+        "vento_dir_cardeal": null,
+        "temp_min_c": null,
+        "temp_max_janela_c": null,
+        "sensacao_largada_c": null,
+        "confianca": null,
+        "ok": false
       },
       "vespera": {
-        "chuva_prob_max_pct": 79,
-        "chuva_mm_total": 0.5,
-        "rajada_max_kmh": 40.0,
-        "confianca": "media"
+        "chuva_prob_max_pct": 24,
+        "chuva_mm_total": 0.0,
+        "rajada_max_kmh": 30.2,
+        "confianca": "baixa"
       },
       "medido_alerta_rio": null
     },
     "grumari": {
       "nome": "Grumari",
-      "status": "confirmado",
-      "motivos": [],
+      "status": "indisponivel",
+      "motivos": [
+        "Open-Meteo nao respondeu agora"
+      ],
       "agora": {
-        "chuva_prob_max_pct": 74,
-        "chuva_prob_largada_pct": 24,
-        "chuva_mm_total": 3.2,
-        "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 13.2,
-        "rajada_max_kmh": 34.9,
-        "vento_dir_cardeal": "SO",
-        "temp_min_c": 24,
-        "temp_max_janela_c": 25,
-        "sensacao_largada_c": 28,
-        "confianca": "media",
-        "ok": true
+        "chuva_prob_max_pct": null,
+        "chuva_prob_largada_pct": null,
+        "chuva_mm_total": null,
+        "chuva_mm_madrugada_antes": null,
+        "vento_med_kmh": null,
+        "rajada_max_kmh": null,
+        "vento_dir_cardeal": null,
+        "temp_min_c": null,
+        "temp_max_janela_c": null,
+        "sensacao_largada_c": null,
+        "confianca": null,
+        "ok": false
       },
       "vespera": {
-        "chuva_prob_max_pct": 82,
-        "chuva_mm_total": 2.6,
-        "rajada_max_kmh": 31.0,
+        "chuva_prob_max_pct": 8,
+        "chuva_mm_total": 0.0,
+        "rajada_max_kmh": 29.9,
         "confianca": "alta"
       },
       "medido_alerta_rio": null
     }
   },
   "fontes": {
-    "open_meteo": true,
+    "open_meteo": false,
     "alerta_rio": false,
     "alerta_rio_erro": "https://websempre.rio.rj.gov.br/json/chuvas: Expecting value: line 1 column 1 (char 0)"
   },
   "vespera": {
-    "gerado_em": "2026-12-02T20:30:22.852061-03:00",
-    "data_alvo": "2026-12-03",
-    "confianca_geral": "media"
+    "gerado_em": "2026-12-03T20:30:22.492762-03:00",
+    "data_alvo": "2026-12-04",
+    "confianca_geral": "baixa"
   }
 }
