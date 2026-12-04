@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T08:16:52.701312-03:00",
+  "gerado_em": "2026-12-04T20:30:21.704252-03:00",
   "data_alvo": "2026-12-05",
   "fonte": "Open-Meteo",
   "versao_coletor": 5,
@@ -8,20 +8,20 @@
       "nome": "Barra/Recreio",
       "temp_min_c": 20,
       "temp_max_janela_c": 23,
-      "temp_med_c": 22,
+      "temp_med_c": 21,
       "sensacao_min_c": 22,
       "sensacao_largada_c": 22,
       "sensacao_final_c": 24,
-      "umidade_max_pct": 85,
+      "umidade_max_pct": 84,
       "visibilidade_min_m": 26060.0,
       "risco_neblina": "baixo",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 0,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 9.0,
-      "rajada_max_kmh": 22.7,
-      "vento_dir_graus": 57,
+      "vento_med_kmh": 9.1,
+      "rajada_max_kmh": 22.3,
+      "vento_dir_graus": 61,
       "vento_dir_cardeal": "NE",
       "nascer_do_sol": "05:00",
       "ok": true,
@@ -33,19 +33,19 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 3,
+            "prob_max_pct": 2,
             "chove": false
           },
           "icon_seamless": {
@@ -71,17 +71,17 @@
       "temp_med_c": 21,
       "sensacao_min_c": 22,
       "sensacao_largada_c": 22,
-      "sensacao_final_c": 24,
-      "umidade_max_pct": 83,
+      "sensacao_final_c": 23,
+      "umidade_max_pct": 82,
       "visibilidade_min_m": 26600.0,
       "risco_neblina": "baixo",
-      "chuva_prob_max_pct": 1,
+      "chuva_prob_max_pct": 0,
       "chuva_prob_largada_pct": 0,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 8.2,
-      "rajada_max_kmh": 25.2,
-      "vento_dir_graus": 60,
+      "vento_med_kmh": 8.7,
+      "rajada_max_kmh": 25.9,
+      "vento_dir_graus": 66,
       "vento_dir_cardeal": "NE",
       "nascer_do_sol": "04:59",
       "ok": true,
@@ -93,25 +93,25 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 0,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 0,
             "chove": false
           },
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 8,
+            "prob_max_pct": 0,
             "chove": false
           },
           "icon_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 3,
+            "prob_max_pct": 0,
             "chove": false
           },
           "gem_seamless": {
@@ -127,21 +127,21 @@
     "grumari": {
       "nome": "Grumari",
       "temp_min_c": 20,
-      "temp_max_janela_c": 23,
+      "temp_max_janela_c": 22,
       "temp_med_c": 21,
       "sensacao_min_c": 22,
       "sensacao_largada_c": 22,
       "sensacao_final_c": 24,
-      "umidade_max_pct": 85,
+      "umidade_max_pct": 84,
       "visibilidade_min_m": 26060.0,
       "risco_neblina": "baixo",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 0,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 9.0,
-      "rajada_max_kmh": 22.7,
-      "vento_dir_graus": 57,
+      "vento_med_kmh": 9.1,
+      "rajada_max_kmh": 22.3,
+      "vento_dir_graus": 61,
       "vento_dir_cardeal": "NE",
       "nascer_do_sol": "05:00",
       "ok": true,
@@ -153,19 +153,19 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 3,
+            "prob_max_pct": 2,
             "chove": false
           },
           "icon_seamless": {
