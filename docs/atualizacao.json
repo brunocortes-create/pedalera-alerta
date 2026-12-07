@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-07T00:47:54.064479-03:00",
-  "hora_local": "00:47",
+  "gerado_em": "2026-12-07T03:15:12.836469-03:00",
+  "hora_local": "03:15",
   "data_alvo": "2026-12-07",
   "status": "confirmado",
   "titulo": "✅ CONFIRMADO",
-  "resumo": "Leitura das 00:47: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
+  "resumo": "Leitura das 03:15: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
   "avisos": [],
   "pontos": {
     "barra_recreio": {
@@ -22,7 +22,7 @@
         "temp_min_c": 22,
         "temp_max_janela_c": 26,
         "sensacao_largada_c": 24,
-        "confianca": "alta",
+        "confianca": "media",
         "ok": true
       },
       "vespera": {
@@ -74,7 +74,7 @@
         "temp_min_c": 21,
         "temp_max_janela_c": 26,
         "sensacao_largada_c": 23,
-        "confianca": "alta",
+        "confianca": "media",
         "ok": true
       },
       "vespera": {
