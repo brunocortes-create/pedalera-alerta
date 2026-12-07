@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-06T03:15:14.703045-03:00",
-  "hora_local": "03:15",
-  "data_alvo": "2026-12-06",
+  "gerado_em": "2026-12-07T00:47:54.064479-03:00",
+  "hora_local": "00:47",
+  "data_alvo": "2026-12-07",
   "status": "confirmado",
   "titulo": "✅ CONFIRMADO",
-  "resumo": "Leitura das 03:15: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
+  "resumo": "Leitura das 00:47: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
   "avisos": [],
   "pontos": {
     "barra_recreio": {
@@ -12,24 +12,24 @@
       "status": "confirmado",
       "motivos": [],
       "agora": {
-        "chuva_prob_max_pct": 82,
-        "chuva_prob_largada_pct": 73,
-        "chuva_mm_total": 1.8,
-        "chuva_mm_madrugada_antes": 0.2,
-        "vento_med_kmh": 4.3,
-        "rajada_max_kmh": 11.5,
-        "vento_dir_cardeal": "NE",
-        "temp_min_c": 20,
-        "temp_max_janela_c": 21,
-        "sensacao_largada_c": 23,
-        "confianca": "media",
+        "chuva_prob_max_pct": 34,
+        "chuva_prob_largada_pct": 29,
+        "chuva_mm_total": 0.0,
+        "chuva_mm_madrugada_antes": 0.0,
+        "vento_med_kmh": 13.0,
+        "rajada_max_kmh": 31.3,
+        "vento_dir_cardeal": "N",
+        "temp_min_c": 22,
+        "temp_max_janela_c": 26,
+        "sensacao_largada_c": 24,
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
-        "chuva_prob_max_pct": 59,
-        "chuva_mm_total": 0.1,
-        "rajada_max_kmh": 10.4,
-        "confianca": "baixa"
+        "chuva_prob_max_pct": 11,
+        "chuva_mm_total": 0.0,
+        "rajada_max_kmh": 26.3,
+        "confianca": "media"
       },
       "medido_alerta_rio": null
     },
@@ -38,24 +38,24 @@
       "status": "confirmado",
       "motivos": [],
       "agora": {
-        "chuva_prob_max_pct": 78,
-        "chuva_prob_largada_pct": 71,
-        "chuva_mm_total": 0.5,
-        "chuva_mm_madrugada_antes": 0.3,
-        "vento_med_kmh": 6.3,
-        "rajada_max_kmh": 19.4,
-        "vento_dir_cardeal": "NE",
-        "temp_min_c": 20,
-        "temp_max_janela_c": 21,
-        "sensacao_largada_c": 22,
-        "confianca": "baixa",
+        "chuva_prob_max_pct": 14,
+        "chuva_prob_largada_pct": 10,
+        "chuva_mm_total": 0.0,
+        "chuva_mm_madrugada_antes": 0.0,
+        "vento_med_kmh": 7.9,
+        "rajada_max_kmh": 34.6,
+        "vento_dir_cardeal": "N",
+        "temp_min_c": 21,
+        "temp_max_janela_c": 24,
+        "sensacao_largada_c": 24,
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
-        "chuva_prob_max_pct": 51,
+        "chuva_prob_max_pct": 14,
         "chuva_mm_total": 0.0,
-        "rajada_max_kmh": 20.2,
-        "confianca": "baixa"
+        "rajada_max_kmh": 32.0,
+        "confianca": "alta"
       },
       "medido_alerta_rio": null
     },
@@ -64,24 +64,24 @@
       "status": "confirmado",
       "motivos": [],
       "agora": {
-        "chuva_prob_max_pct": 82,
-        "chuva_prob_largada_pct": 73,
-        "chuva_mm_total": 1.8,
-        "chuva_mm_madrugada_antes": 0.2,
-        "vento_med_kmh": 4.3,
-        "rajada_max_kmh": 11.5,
-        "vento_dir_cardeal": "NE",
-        "temp_min_c": 20,
-        "temp_max_janela_c": 21,
-        "sensacao_largada_c": 22,
-        "confianca": "media",
+        "chuva_prob_max_pct": 34,
+        "chuva_prob_largada_pct": 29,
+        "chuva_mm_total": 0.0,
+        "chuva_mm_madrugada_antes": 0.0,
+        "vento_med_kmh": 13.0,
+        "rajada_max_kmh": 31.3,
+        "vento_dir_cardeal": "N",
+        "temp_min_c": 21,
+        "temp_max_janela_c": 26,
+        "sensacao_largada_c": 23,
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
-        "chuva_prob_max_pct": 59,
-        "chuva_mm_total": 0.1,
-        "rajada_max_kmh": 10.4,
-        "confianca": "baixa"
+        "chuva_prob_max_pct": 11,
+        "chuva_mm_total": 0.0,
+        "rajada_max_kmh": 26.3,
+        "confianca": "media"
       },
       "medido_alerta_rio": null
     }
@@ -92,8 +92,8 @@
     "alerta_rio_erro": "https://websempre.rio.rj.gov.br/json/chuvas: Expecting value: line 1 column 1 (char 0)"
   },
   "vespera": {
-    "gerado_em": "2026-12-05T20:30:23.543332-03:00",
-    "data_alvo": "2026-12-06",
-    "confianca_geral": "baixa"
+    "gerado_em": "2026-12-06T20:30:26.705897-03:00",
+    "data_alvo": "2026-12-07",
+    "confianca_geral": "media"
   }
 }
