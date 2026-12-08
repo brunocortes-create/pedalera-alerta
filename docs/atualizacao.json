@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-08T03:15:15.015552-03:00",
-  "hora_local": "03:15",
+  "gerado_em": "2026-12-08T04:52:39.271066-03:00",
+  "hora_local": "04:52",
   "data_alvo": "2026-12-08",
   "status": "confirmado",
   "titulo": "✅ CONFIRMADO",
-  "resumo": "Leitura das 03:15: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
+  "resumo": "Leitura das 04:52: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
   "avisos": [],
   "pontos": {
     "barra_recreio": {
@@ -16,13 +16,13 @@
         "chuva_prob_largada_pct": 0,
         "chuva_mm_total": 0.0,
         "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 8.3,
-        "rajada_max_kmh": 20.5,
+        "vento_med_kmh": 7.0,
+        "rajada_max_kmh": 21.6,
         "vento_dir_cardeal": "NO",
-        "temp_min_c": 23,
+        "temp_min_c": 22,
         "temp_max_janela_c": 26,
-        "sensacao_largada_c": 27,
-        "confianca": "media",
+        "sensacao_largada_c": 26,
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
@@ -42,13 +42,13 @@
         "chuva_prob_largada_pct": 2,
         "chuva_mm_total": 0.0,
         "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 5.0,
-        "rajada_max_kmh": 20.2,
+        "vento_med_kmh": 7.1,
+        "rajada_max_kmh": 23.4,
         "vento_dir_cardeal": "NO",
         "temp_min_c": 22,
         "temp_max_janela_c": 26,
-        "sensacao_largada_c": 25,
-        "confianca": "media",
+        "sensacao_largada_c": 26,
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
@@ -68,13 +68,13 @@
         "chuva_prob_largada_pct": 0,
         "chuva_mm_total": 0.0,
         "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 8.3,
-        "rajada_max_kmh": 20.5,
+        "vento_med_kmh": 7.0,
+        "rajada_max_kmh": 21.6,
         "vento_dir_cardeal": "NO",
         "temp_min_c": 22,
         "temp_max_janela_c": 26,
         "sensacao_largada_c": 26,
-        "confianca": "media",
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
