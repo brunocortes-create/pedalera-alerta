@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09T16:27:56.104505-03:00",
+  "gerado_em": "2026-12-09T20:30:23.025360-03:00",
   "data_alvo": "2026-12-10",
   "fonte": "Open-Meteo",
   "versao_coletor": 5,
@@ -15,8 +15,8 @@
       "umidade_max_pct": 96,
       "visibilidade_min_m": 19000.0,
       "risco_neblina": "alto",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 1,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
       "vento_med_kmh": 5.4,
@@ -33,13 +33,13 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
-            "mm_janela": -0.09,
-            "mm_largada": -0.09,
-            "prob_max_pct": 1,
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
@@ -75,8 +75,8 @@
       "umidade_max_pct": 94,
       "visibilidade_min_m": 19080.0,
       "risco_neblina": "medio",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 1,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
       "vento_med_kmh": 4.5,
@@ -93,13 +93,13 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
@@ -135,8 +135,8 @@
       "umidade_max_pct": 96,
       "visibilidade_min_m": 19000.0,
       "risco_neblina": "alto",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 1,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
       "vento_med_kmh": 5.4,
@@ -153,13 +153,13 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
-            "mm_janela": -0.09,
-            "mm_largada": -0.09,
-            "prob_max_pct": 1,
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
