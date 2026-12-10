@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10T07:49:48.612990-03:00",
+  "gerado_em": "2026-12-10T18:25:04.496961-03:00",
   "data_alvo": "2026-12-11",
   "fonte": "Open-Meteo",
   "versao_coletor": 5,
@@ -7,21 +7,21 @@
     "barra_recreio": {
       "nome": "Barra/Recreio",
       "temp_min_c": 26,
-      "temp_max_janela_c": 29,
+      "temp_max_janela_c": 30,
       "temp_med_c": 27,
       "sensacao_min_c": 28,
       "sensacao_largada_c": 28,
-      "sensacao_final_c": 33,
-      "umidade_max_pct": 80,
+      "sensacao_final_c": 32,
+      "umidade_max_pct": 77,
       "visibilidade_min_m": 29340.0,
       "risco_neblina": "baixo",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 1,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.1,
-      "vento_med_kmh": 14.9,
-      "rajada_max_kmh": 31.0,
-      "vento_dir_graus": 354,
+      "vento_med_kmh": 18.2,
+      "rajada_max_kmh": 40.0,
+      "vento_dir_graus": 346,
       "vento_dir_cardeal": "N",
       "nascer_do_sol": "05:01",
       "ok": true,
@@ -33,19 +33,19 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 3,
+            "prob_max_pct": 0,
             "chove": false
           },
           "icon_seamless": {
@@ -57,7 +57,7 @@
           "gem_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 2,
+            "prob_max_pct": 0,
             "chove": false
           }
         }
@@ -69,19 +69,19 @@
       "temp_min_c": 24,
       "temp_max_janela_c": 29,
       "temp_med_c": 26,
-      "sensacao_min_c": 28,
-      "sensacao_largada_c": 28,
-      "sensacao_final_c": 34,
-      "umidade_max_pct": 96,
-      "visibilidade_min_m": 5700.0,
+      "sensacao_min_c": 29,
+      "sensacao_largada_c": 29,
+      "sensacao_final_c": 35,
+      "umidade_max_pct": 94,
+      "visibilidade_min_m": 19660.0,
       "risco_neblina": "medio",
-      "chuva_prob_max_pct": 0,
-      "chuva_prob_largada_pct": 0,
+      "chuva_prob_max_pct": 4,
+      "chuva_prob_largada_pct": 4,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 8.9,
+      "vento_med_kmh": 7.5,
       "rajada_max_kmh": 25.6,
-      "vento_dir_graus": 359,
+      "vento_dir_graus": 350,
       "vento_dir_cardeal": "N",
       "nascer_do_sol": "05:00",
       "ok": true,
@@ -93,13 +93,13 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 4,
             "chove": false
           },
           "ecmwf_ifs025": {
-            "mm_janela": -0.09,
-            "mm_largada": -0.09,
-            "prob_max_pct": 0,
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
+            "prob_max_pct": 4,
             "chove": false
           },
           "gfs_seamless": {
@@ -117,7 +117,7 @@
           "gem_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 5,
+            "prob_max_pct": 0,
             "chove": false
           }
         }
@@ -126,22 +126,22 @@
     },
     "grumari": {
       "nome": "Grumari",
-      "temp_min_c": 25,
+      "temp_min_c": 26,
       "temp_max_janela_c": 29,
       "temp_med_c": 27,
       "sensacao_min_c": 28,
       "sensacao_largada_c": 28,
-      "sensacao_final_c": 33,
-      "umidade_max_pct": 80,
+      "sensacao_final_c": 32,
+      "umidade_max_pct": 77,
       "visibilidade_min_m": 29340.0,
       "risco_neblina": "baixo",
-      "chuva_prob_max_pct": 1,
-      "chuva_prob_largada_pct": 1,
+      "chuva_prob_max_pct": 2,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.1,
-      "vento_med_kmh": 14.9,
-      "rajada_max_kmh": 31.0,
-      "vento_dir_graus": 354,
+      "vento_med_kmh": 18.2,
+      "rajada_max_kmh": 40.0,
+      "vento_dir_graus": 346,
       "vento_dir_cardeal": "N",
       "nascer_do_sol": "05:01",
       "ok": true,
@@ -153,19 +153,19 @@
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 1,
+            "prob_max_pct": 2,
             "chove": false
           },
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 3,
+            "prob_max_pct": 0,
             "chove": false
           },
           "icon_seamless": {
@@ -177,7 +177,7 @@
           "gem_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 2,
+            "prob_max_pct": 0,
             "chove": false
           }
         }
