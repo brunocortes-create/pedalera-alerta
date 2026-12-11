@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T19:28:05.133728-03:00",
+  "gerado_em": "2026-12-11T20:30:30.894354-03:00",
   "data_alvo": "2026-12-12",
   "fonte": "Open-Meteo",
   "versao_coletor": 5,
@@ -27,7 +27,7 @@
       "ok": true,
       "modelos": {
         "modelos_total": 5,
-        "modelos_com_chuva": 2,
+        "modelos_com_chuva": 1,
         "chuva_mm_max_modelos": 7.6,
         "detalhe": {
           "best_match": {
@@ -43,10 +43,10 @@
             "chove": false
           },
           "gfs_seamless": {
-            "mm_janela": 2.0,
-            "mm_largada": 2.0,
+            "mm_janela": 0.1,
+            "mm_largada": 0.0,
             "prob_max_pct": 45,
-            "chove": true
+            "chove": false
           },
           "icon_seamless": {
             "mm_janela": 0.0,
@@ -62,7 +62,7 @@
           }
         }
       },
-      "confianca": "baixa"
+      "confianca": "media"
     },
     "zona_sul": {
       "nome": "Zona Sul",
@@ -75,8 +75,8 @@
       "umidade_max_pct": 99,
       "visibilidade_min_m": 580.0,
       "risco_neblina": "alto",
-      "chuva_prob_max_pct": 11,
-      "chuva_prob_largada_pct": 11,
+      "chuva_prob_max_pct": 4,
+      "chuva_prob_largada_pct": 2,
       "chuva_mm_total": 0.0,
       "chuva_mm_madrugada_antes": 0.0,
       "vento_med_kmh": 3.0,
@@ -88,23 +88,23 @@
       "modelos": {
         "modelos_total": 5,
         "modelos_com_chuva": 0,
-        "chuva_mm_max_modelos": 0.3,
+        "chuva_mm_max_modelos": 0.1,
         "detalhe": {
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 11,
+            "prob_max_pct": 4,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 11,
+            "prob_max_pct": 4,
             "chove": false
           },
           "gfs_seamless": {
-            "mm_janela": 0.3,
-            "mm_largada": 0.3,
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
             "prob_max_pct": 41,
             "chove": false
           },
@@ -147,7 +147,7 @@
       "ok": true,
       "modelos": {
         "modelos_total": 5,
-        "modelos_com_chuva": 2,
+        "modelos_com_chuva": 1,
         "chuva_mm_max_modelos": 7.6,
         "detalhe": {
           "best_match": {
@@ -163,10 +163,10 @@
             "chove": false
           },
           "gfs_seamless": {
-            "mm_janela": 2.0,
-            "mm_largada": 2.0,
+            "mm_janela": 0.1,
+            "mm_largada": 0.0,
             "prob_max_pct": 45,
-            "chove": true
+            "chove": false
           },
           "icon_seamless": {
             "mm_janela": 0.0,
@@ -182,8 +182,8 @@
           }
         }
       },
-      "confianca": "baixa"
+      "confianca": "media"
     }
   },
-  "confianca_geral": "baixa"
+  "confianca_geral": "media"
 }
