@@ -1,123 +1,123 @@
 {
-  "gerado_em": "2026-12-14T20:31:20.418393-03:00",
-  "data_alvo": "2026-12-15",
+  "gerado_em": "2026-12-15T13:14:36.794436-03:00",
+  "data_alvo": "2026-12-16",
   "fonte": "Open-Meteo",
   "versao_coletor": 5,
   "pontos": {
     "barra_recreio": {
       "nome": "Barra/Recreio",
-      "temp_min_c": 26,
-      "temp_max_janela_c": 31,
-      "temp_med_c": 28,
-      "sensacao_min_c": 31,
-      "sensacao_largada_c": 31,
-      "sensacao_final_c": 36,
-      "umidade_max_pct": 94,
-      "visibilidade_min_m": 18960.0,
-      "risco_neblina": "medio",
-      "chuva_prob_max_pct": 0,
-      "chuva_prob_largada_pct": 0,
-      "chuva_mm_total": 0.0,
-      "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 8.9,
-      "rajada_max_kmh": 23.0,
-      "vento_dir_graus": 14,
-      "vento_dir_cardeal": "N",
-      "nascer_do_sol": "05:03",
-      "ok": true,
-      "modelos": {
-        "modelos_total": 5,
-        "modelos_com_chuva": 0,
-        "chuva_mm_max_modelos": 0.0,
-        "detalhe": {
-          "best_match": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
-            "chove": false
-          },
-          "ecmwf_ifs025": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
-            "chove": false
-          },
-          "gfs_seamless": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
-            "chove": false
-          },
-          "icon_seamless": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
-            "chove": false
-          },
-          "gem_seamless": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
-            "chove": false
-          }
-        }
-      },
-      "confianca": "alta"
-    },
-    "zona_sul": {
-      "nome": "Zona Sul",
       "temp_min_c": 25,
       "temp_max_janela_c": 30,
       "temp_med_c": 27,
       "sensacao_min_c": 30,
       "sensacao_largada_c": 30,
       "sensacao_final_c": 36,
-      "umidade_max_pct": 99,
-      "visibilidade_min_m": 580.0,
-      "risco_neblina": "alto",
-      "chuva_prob_max_pct": 0,
-      "chuva_prob_largada_pct": 0,
+      "umidade_max_pct": 93,
+      "visibilidade_min_m": 18900.0,
+      "risco_neblina": "medio",
+      "chuva_prob_max_pct": 34,
+      "chuva_prob_largada_pct": 34,
       "chuva_mm_total": 0.0,
-      "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 5.5,
-      "rajada_max_kmh": 19.1,
-      "vento_dir_graus": 3,
+      "chuva_mm_madrugada_antes": 0.1,
+      "vento_med_kmh": 6.6,
+      "rajada_max_kmh": 19.8,
+      "vento_dir_graus": 355,
       "vento_dir_cardeal": "N",
-      "nascer_do_sol": "05:01",
+      "nascer_do_sol": "05:03",
       "ok": true,
       "modelos": {
         "modelos_total": 5,
-        "modelos_com_chuva": 0,
-        "chuva_mm_max_modelos": 0.0,
+        "modelos_com_chuva": 1,
+        "chuva_mm_max_modelos": 13.9,
         "detalhe": {
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 34,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 34,
             "chove": false
           },
           "gfs_seamless": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "mm_janela": 0.2,
+            "mm_largada": 0.2,
+            "prob_max_pct": 43,
             "chove": false
           },
           "icon_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 10,
+            "chove": false
+          },
+          "gem_seamless": {
+            "mm_janela": 13.9,
+            "mm_largada": 0.1,
+            "prob_max_pct": 34,
+            "chove": true
+          }
+        }
+      },
+      "confianca": "media"
+    },
+    "zona_sul": {
+      "nome": "Zona Sul",
+      "temp_min_c": 25,
+      "temp_max_janela_c": 30,
+      "temp_med_c": 26,
+      "sensacao_min_c": 31,
+      "sensacao_largada_c": 31,
+      "sensacao_final_c": 36,
+      "umidade_max_pct": 94,
+      "visibilidade_min_m": 19380.0,
+      "risco_neblina": "medio",
+      "chuva_prob_max_pct": 32,
+      "chuva_prob_largada_pct": 32,
+      "chuva_mm_total": 0.0,
+      "chuva_mm_madrugada_antes": 0.3,
+      "vento_med_kmh": 3.9,
+      "rajada_max_kmh": 17.3,
+      "vento_dir_graus": 51,
+      "vento_dir_cardeal": "NE",
+      "nascer_do_sol": "05:02",
+      "ok": true,
+      "modelos": {
+        "modelos_total": 5,
+        "modelos_com_chuva": 0,
+        "chuva_mm_max_modelos": 0.3,
+        "detalhe": {
+          "best_match": {
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
+            "prob_max_pct": 32,
+            "chove": false
+          },
+          "ecmwf_ifs025": {
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
+            "prob_max_pct": 32,
+            "chove": false
+          },
+          "gfs_seamless": {
+            "mm_janela": 0.3,
+            "mm_largada": 0.3,
+            "prob_max_pct": 53,
+            "chove": false
+          },
+          "icon_seamless": {
+            "mm_janela": 0.0,
+            "mm_largada": 0.0,
+            "prob_max_pct": 8,
             "chove": false
           },
           "gem_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 20,
             "chove": false
           }
         }
@@ -126,64 +126,64 @@
     },
     "grumari": {
       "nome": "Grumari",
-      "temp_min_c": 26,
+      "temp_min_c": 25,
       "temp_max_janela_c": 30,
-      "temp_med_c": 28,
-      "sensacao_min_c": 31,
-      "sensacao_largada_c": 31,
+      "temp_med_c": 27,
+      "sensacao_min_c": 30,
+      "sensacao_largada_c": 30,
       "sensacao_final_c": 36,
-      "umidade_max_pct": 94,
-      "visibilidade_min_m": 18960.0,
+      "umidade_max_pct": 93,
+      "visibilidade_min_m": 18900.0,
       "risco_neblina": "medio",
-      "chuva_prob_max_pct": 0,
-      "chuva_prob_largada_pct": 0,
+      "chuva_prob_max_pct": 34,
+      "chuva_prob_largada_pct": 34,
       "chuva_mm_total": 0.0,
-      "chuva_mm_madrugada_antes": 0.0,
-      "vento_med_kmh": 8.9,
-      "rajada_max_kmh": 23.0,
-      "vento_dir_graus": 14,
+      "chuva_mm_madrugada_antes": 0.1,
+      "vento_med_kmh": 6.6,
+      "rajada_max_kmh": 19.8,
+      "vento_dir_graus": 355,
       "vento_dir_cardeal": "N",
       "nascer_do_sol": "05:03",
       "ok": true,
       "modelos": {
         "modelos_total": 5,
-        "modelos_com_chuva": 0,
-        "chuva_mm_max_modelos": 0.0,
+        "modelos_com_chuva": 1,
+        "chuva_mm_max_modelos": 13.9,
         "detalhe": {
           "best_match": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 34,
             "chove": false
           },
           "ecmwf_ifs025": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 34,
             "chove": false
           },
           "gfs_seamless": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "mm_janela": 0.2,
+            "mm_largada": 0.2,
+            "prob_max_pct": 43,
             "chove": false
           },
           "icon_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 10,
             "chove": false
           },
           "gem_seamless": {
-            "mm_janela": 0.0,
-            "mm_largada": 0.0,
-            "prob_max_pct": 0,
-            "chove": false
+            "mm_janela": 13.9,
+            "mm_largada": 0.1,
+            "prob_max_pct": 34,
+            "chove": true
           }
         }
       },
-      "confianca": "alta"
+      "confianca": "media"
     }
   },
-  "confianca_geral": "alta"
+  "confianca_geral": "media"
 }
