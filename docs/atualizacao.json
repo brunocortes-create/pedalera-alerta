@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-18T03:15:18.634584-03:00",
+  "gerado_em": "2026-12-19T03:15:15.822139-03:00",
   "hora_local": "03:15",
-  "data_alvo": "2026-12-18",
+  "data_alvo": "2026-12-19",
   "status": "confirmado",
   "titulo": "✅ CONFIRMADO",
   "resumo": "Leitura das 03:15: nada mudou de relevante desde o boletim da noite. Vale o que está escrito abaixo.",
@@ -12,23 +12,23 @@
       "status": "confirmado",
       "motivos": [],
       "agora": {
-        "chuva_prob_max_pct": 9,
-        "chuva_prob_largada_pct": 9,
+        "chuva_prob_max_pct": 7,
+        "chuva_prob_largada_pct": 7,
         "chuva_mm_total": 0.0,
         "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 6.7,
-        "rajada_max_kmh": 20.9,
-        "vento_dir_cardeal": "NE",
-        "temp_min_c": 22,
-        "temp_max_janela_c": 25,
-        "sensacao_largada_c": 25,
+        "vento_med_kmh": 5.4,
+        "rajada_max_kmh": 14.0,
+        "vento_dir_cardeal": "N",
+        "temp_min_c": 25,
+        "temp_max_janela_c": 28,
+        "sensacao_largada_c": 30,
         "confianca": "alta",
         "ok": true
       },
       "vespera": {
-        "chuva_prob_max_pct": 6,
+        "chuva_prob_max_pct": 21,
         "chuva_mm_total": 0.0,
-        "rajada_max_kmh": 20.9,
+        "rajada_max_kmh": 16.2,
         "confianca": "alta"
       },
       "medido_alerta_rio": null
@@ -38,24 +38,24 @@
       "status": "confirmado",
       "motivos": [],
       "agora": {
-        "chuva_prob_max_pct": 50,
-        "chuva_prob_largada_pct": 50,
-        "chuva_mm_total": 0.1,
-        "chuva_mm_madrugada_antes": 0.4,
-        "vento_med_kmh": 5.5,
-        "rajada_max_kmh": 19.4,
-        "vento_dir_cardeal": "L",
-        "temp_min_c": 22,
-        "temp_max_janela_c": 24,
-        "sensacao_largada_c": 26,
-        "confianca": "media",
+        "chuva_prob_max_pct": 7,
+        "chuva_prob_largada_pct": 7,
+        "chuva_mm_total": 0.0,
+        "chuva_mm_madrugada_antes": 0.0,
+        "vento_med_kmh": 6.1,
+        "rajada_max_kmh": 21.6,
+        "vento_dir_cardeal": "NE",
+        "temp_min_c": 24,
+        "temp_max_janela_c": 27,
+        "sensacao_largada_c": 30,
+        "confianca": "alta",
         "ok": true
       },
       "vespera": {
         "chuva_prob_max_pct": 24,
-        "chuva_mm_total": 0.1,
-        "rajada_max_kmh": 19.4,
-        "confianca": "media"
+        "chuva_mm_total": 0.0,
+        "rajada_max_kmh": 17.3,
+        "confianca": "alta"
       },
       "medido_alerta_rio": null
     },
@@ -64,23 +64,23 @@
       "status": "confirmado",
       "motivos": [],
       "agora": {
-        "chuva_prob_max_pct": 9,
-        "chuva_prob_largada_pct": 9,
+        "chuva_prob_max_pct": 7,
+        "chuva_prob_largada_pct": 7,
         "chuva_mm_total": 0.0,
         "chuva_mm_madrugada_antes": 0.0,
-        "vento_med_kmh": 6.7,
-        "rajada_max_kmh": 20.9,
-        "vento_dir_cardeal": "NE",
-        "temp_min_c": 22,
-        "temp_max_janela_c": 25,
-        "sensacao_largada_c": 25,
+        "vento_med_kmh": 5.4,
+        "rajada_max_kmh": 14.0,
+        "vento_dir_cardeal": "N",
+        "temp_min_c": 25,
+        "temp_max_janela_c": 28,
+        "sensacao_largada_c": 30,
         "confianca": "alta",
         "ok": true
       },
       "vespera": {
-        "chuva_prob_max_pct": 6,
+        "chuva_prob_max_pct": 21,
         "chuva_mm_total": 0.0,
-        "rajada_max_kmh": 20.9,
+        "rajada_max_kmh": 16.2,
         "confianca": "alta"
       },
       "medido_alerta_rio": null
@@ -89,11 +89,11 @@
   "fontes": {
     "open_meteo": true,
     "alerta_rio": false,
-    "alerta_rio_erro": "https://websempre.rio.rj.gov.br/json/chuvas: Expecting value: line 1 column 1 (char 0)"
+    "alerta_rio_erro": "https://websempre.rio.rj.gov.br/json/chuvas: <urlopen error [Errno 111] Connection refused>"
   },
   "vespera": {
-    "gerado_em": "2026-12-17T22:46:30.460200-03:00",
-    "data_alvo": "2026-12-18",
-    "confianca_geral": "media"
+    "gerado_em": "2026-12-18T22:41:32.172450-03:00",
+    "data_alvo": "2026-12-19",
+    "confianca_geral": "alta"
   }
 }
