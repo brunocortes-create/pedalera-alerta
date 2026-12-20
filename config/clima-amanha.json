@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T20:30:40.885936-03:00",
+  "gerado_em": "2026-12-19T22:26:56.523778-03:00",
   "data_alvo": "2026-12-20",
   "fonte": "Open-Meteo",
   "versao_coletor": 5,
@@ -45,7 +45,7 @@
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 12,
             "chove": false
           },
           "icon_seamless": {
@@ -105,7 +105,7 @@
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 4,
+            "prob_max_pct": 10,
             "chove": false
           },
           "icon_seamless": {
@@ -165,7 +165,7 @@
           "gfs_seamless": {
             "mm_janela": 0.0,
             "mm_largada": 0.0,
-            "prob_max_pct": 0,
+            "prob_max_pct": 12,
             "chove": false
           },
           "icon_seamless": {
